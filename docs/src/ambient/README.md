@@ -30,7 +30,7 @@ Ambient module declaration.
 
 ### ambientShape
 
-Defined in: [src/ambient.d.ts:14](https://github.com/mulekick/typescript-launchpad/blob/936c913f721b904058caa46397daea79fcd7966b/src/ambient.d.ts#L14)
+Defined in: [src/ambient.d.ts:14](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/ambient.d.ts#L14)
 
 Declare interface
 
@@ -38,6 +38,6 @@ Declare interface
 
 | Property | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="one"></a> `one` | `string` | [src/ambient.d.ts:15](https://github.com/mulekick/typescript-launchpad/blob/936c913f721b904058caa46397daea79fcd7966b/src/ambient.d.ts#L15) |
-| <a id="two"></a> `two` | () => `string` | [src/ambient.d.ts:16](https://github.com/mulekick/typescript-launchpad/blob/936c913f721b904058caa46397daea79fcd7966b/src/ambient.d.ts#L16) |
-| <a id="three"></a> `three` | `Promise`<`string`> | [src/ambient.d.ts:17](https://github.com/mulekick/typescript-launchpad/blob/936c913f721b904058caa46397daea79fcd7966b/src/ambient.d.ts#L17) |
+| <a id="property-one"></a> `one` | `string` | [src/ambient.d.ts:15](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/ambient.d.ts#L15) |
+| <a id="property-two"></a> `two` | () => `string` | [src/ambient.d.ts:16](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/ambient.d.ts#L16) |
+| <a id="property-three"></a> `three` | `Promise`<`string`> | [src/ambient.d.ts:17](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/ambient.d.ts#L17) |

@@ -4,16 +4,20 @@ export default {
     sourceMaps: false,
     presets: [
         [ `@babel/preset-typescript`, {
-            isTSX: false,
-            allExtensions: true,
+            allowNamespaces: true,
             disallowAmbiguousJSXLike: true,
-            onlyRemoveTypeImports: true,
+            ignoreExtensions: true,
             rewriteImportExtensions: true
         } ],
         [ `@babel/preset-env`, {
-            useBuiltIns: `usage`,
-            corejs: `3.49.0`
+            corejs: `3.50.0`
         } ]
     ],
-    plugins: [ `babel-plugin-transform-import-meta` ]
+    plugins: [
+        `babel-plugin-transform-import-meta`,
+        [ `polyfill-corejs3`, {
+            method: `usage-global`,
+            version: `3.50.0`
+        } ]
+    ]
 };

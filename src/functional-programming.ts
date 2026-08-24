@@ -7,7 +7,7 @@
  * @categoryDescription 3. Typed higher order functions usage
  */
 
-/* eslint-disable no-param-reassign */
+/* eslint-disable no-param-reassign, no-useless-assignment */
 
 // import primitives
 import console from "node:console";
@@ -58,7 +58,8 @@ export const promisifyAsyncFn: PromisifyFunction<(...args: [number, number]) => 
         const result = await fn(...args);
         return result;
     } catch (err: unknown) {
-        throw new Error(err instanceof Error ? err.message : `unknown error`);
+        throw new Error(err instanceof Error ? err.message : `unknown error`, {cause: err});
+
     }
 };
 

@@ -3,9 +3,10 @@
  * @module
  * @remarks
  * - Illustrate how the compiler flags common errors as well as type-specific errors.
+ * - Linting errors are ignored on purpose, only compiler errors are shown.
  */
 
-/* eslint-disable prefer-arrow-callback */
+/* eslint-disable @typescript-eslint/restrict-template-expressions, @typescript-eslint/no-unsafe-return, @typescript-eslint/no-unnecessary-condition, @typescript-eslint/unbound-method, @typescript-eslint/no-unsafe-call, no-useless-assignment, prefer-arrow-callback */
 
 // import primitives
 import console from "node:console";

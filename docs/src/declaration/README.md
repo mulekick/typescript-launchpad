@@ -33,7 +33,7 @@ Sample declaration file.
 
 ### anotherShape
 
-Defined in: [src/declaration.d.ts:16](https://github.com/mulekick/typescript-launchpad/blob/936c913f721b904058caa46397daea79fcd7966b/src/declaration.d.ts#L16)
+Defined in: [src/declaration.d.ts:16](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/declaration.d.ts#L16)
 
 Interface declaration.
 
@@ -41,8 +41,8 @@ Interface declaration.
 
 | Property | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="aye"></a> `aye` | `string` | [src/declaration.d.ts:17](https://github.com/mulekick/typescript-launchpad/blob/936c913f721b904058caa46397daea79fcd7966b/src/declaration.d.ts#L17) |
-| <a id="bee"></a> `bee` | `number` | [src/declaration.d.ts:18](https://github.com/mulekick/typescript-launchpad/blob/936c913f721b904058caa46397daea79fcd7966b/src/declaration.d.ts#L18) |
+| <a id="property-aye"></a> `aye` | `string` | [src/declaration.d.ts:17](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/declaration.d.ts#L17) |
+| <a id="property-bee"></a> `bee` | `number` | [src/declaration.d.ts:18](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/declaration.d.ts#L18) |
 
 ## Type Aliases
 
@@ -52,6 +52,6 @@ Interface declaration.
 type returnVoid = returnVoid;
 ```
 
-Defined in: [src/declaration.d.ts:25](https://github.com/mulekick/typescript-launchpad/blob/936c913f721b904058caa46397daea79fcd7966b/src/declaration.d.ts#L25)
+Defined in: [src/declaration.d.ts:25](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/declaration.d.ts#L25)
 
 Type declaration.

@@ -9,7 +9,7 @@
  * @categoryDescription 5. Special import patterns
  */
 
-/* eslint-disable n/no-missing-import, import/no-unresolved */
+/* eslint-disable n/no-missing-import, import-x/no-unresolved */
 
 // import modules
 import {derivedClass, objectClass} from "./basic-types.ts";

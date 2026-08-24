@@ -1,6 +1,6 @@
 {
     "name": "my-awesome-typescript-project",
-    "version": "2.0.0",
+    "version": "2.1.0",
     "private": true,
     "description": "Ready to use environment for running and building typescript code.",
     "type": "module",
@@ -13,23 +13,25 @@
         "docs:build": "npx typedoc"
     },
     "dependencies": {
-        "core-js": "^3.49.0"
+        "core-js": "^3.50.0"
     },
     "devDependencies": {
-        "@babel/cli": "^7.29.7",
-        "@babel/core": "^7.29.7",
-        "@babel/preset-env": "^7.29.7",
-        "@babel/preset-typescript": "^7.29.7",
-        "@mulekick/eslint-config-muleslint": "^3.0.1",
+        "@babel/cli": "^8.0.4",
+        "@babel/core": "^8.0.1",
+        "@babel/preset-env": "^8.0.2",
+        "@babel/preset-typescript": "^8.0.1",
+        "@mulekick/eslint-config-muleslint": "^3.1.0",
         "@types/node": "^25.9.3",
-        "babel-plugin-transform-import-meta": "^2.3.3",
-        "eslint": "^9.39.4",
-        "globals": "^17.6.0",
+        "babel-plugin-polyfill-corejs3": "^1.0.0",
+        "babel-plugin-transform-import-meta": "^3.0.0",
+        "eslint": "^10.9.0",
+        "globals": "^17.11.0",
         "remark-insert-headings": "^1.0.0",
         "remark-toc": "^9.0.0",
-        "tsx": "^4.22.4",
-        "typedoc": "^0.28.19",
+        "tsx": "^4.23.12",
+        "typedoc": "^0.28.20",
         "typedoc-plugin-markdown": "^4.12.0",
+        "typedoc-plugin-missing-exports": "^4.1.4",
         "typedoc-plugin-remark": "^2.0.1",
         "typescript": "^6.0.3"
     },

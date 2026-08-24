@@ -7,7 +7,7 @@
  * @categoryDescription 3. Union-based narrowing
  */
 
-/* eslint-disable @typescript-eslint/no-shadow */
+/* eslint-disable @typescript-eslint/no-shadow, no-useless-assignment */
 
 // import modules
 import {events} from "./composed-types.ts";

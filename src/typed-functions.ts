@@ -10,7 +10,7 @@
  * @categoryDescription 6. `void` corner case
  */
 
-/* eslint-disable @typescript-eslint/no-shadow, @typescript-eslint/no-unused-vars */
+/* eslint-disable @typescript-eslint/no-shadow, @typescript-eslint/no-unused-vars, no-useless-assignment */
 
 // import modules
 import {objectClass, derivedClass, original, literal} from "./basic-types.ts";

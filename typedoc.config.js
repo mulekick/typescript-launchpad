@@ -15,8 +15,10 @@ export default {
         name: `markdown`,
         path: `./docs`
     } ],
-    plugin: [ `typedoc-plugin-markdown`, `typedoc-plugin-remark` ],
-    // plugin specific
+    plugin: [ `typedoc-plugin-missing-exports`, `typedoc-plugin-markdown`, `typedoc-plugin-remark` ],
+    // typedoc-plugin-missing-exports specific
+    placeInternalsInOwningModule: true,
+    // typedoc-plugin-markdown specific
     outputFileStrategy: `modules`,
     expandObjects: true,
     useCodeBlocks: true,
