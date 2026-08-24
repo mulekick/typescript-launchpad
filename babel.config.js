@@ -3,14 +3,14 @@ export default {
     sourceType: `module`,
     sourceMaps: false,
     presets: [
+        [ `@babel/preset-env`, {
+            corejs: `3.50.0`
+        } ],
         [ `@babel/preset-typescript`, {
             allowNamespaces: true,
             disallowAmbiguousJSXLike: true,
             ignoreExtensions: true,
             rewriteImportExtensions: true
-        } ],
-        [ `@babel/preset-env`, {
-            corejs: `3.50.0`
         } ]
     ],
     plugins: [
