@@ -22,7 +22,7 @@ Code narrowing.
 function whichPrimitiveType(v): string;
 ```
 
-Defined in: [src/code-narrowing.ts:26](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/code-narrowing.ts#L26)
+Defined in: [src/code-narrowing.ts:26](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/code-narrowing.ts#L26)
 
 `typeof` and `instanceof` based narrowing
 
@@ -49,7 +49,7 @@ Defined in: [src/code-narrowing.ts:26](https://github.com/mulekick/typescript-la
 function isExtended(o): o is extendedShape;
 ```
 
-Defined in: [src/code-narrowing.ts:59](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/code-narrowing.ts#L59)
+Defined in: [src/code-narrowing.ts:59](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/code-narrowing.ts#L59)
 
 Type predicate
 
@@ -76,7 +76,7 @@ Type predicate
 function runPredicate(o): symbol;
 ```
 
-Defined in: [src/code-narrowing.ts:73](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/code-narrowing.ts#L73)
+Defined in: [src/code-narrowing.ts:73](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/code-narrowing.ts#L73)
 
 Narrowing with predicate
 
@@ -106,7 +106,7 @@ Narrowing with predicate
 function processEvent(o): string;
 ```
 
-Defined in: [src/code-narrowing.ts:88](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/code-narrowing.ts#L88)
+Defined in: [src/code-narrowing.ts:88](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/code-narrowing.ts#L88)
 
 Narrowing with discriminated unions
 

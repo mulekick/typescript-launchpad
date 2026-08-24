@@ -25,6 +25,6 @@ Sample implementation file.
 const anotherObject: anotherShape;
 ```
 
-Defined in: [src/implementation.ts:14](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/implementation.ts#L14)
+Defined in: [src/implementation.ts:14](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/implementation.ts#L14)
 
 Access interface.

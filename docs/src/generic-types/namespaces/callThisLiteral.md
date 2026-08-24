@@ -26,7 +26,7 @@ Implement a typed callable object literal.
 one: string;
 ```
 
-Defined in: [src/generic-types.ts:190](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/generic-types.ts#L190)
+Defined in: [src/generic-types.ts:190](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/generic-types.ts#L190)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/generic-types.ts:190](https://github.com/mulekick/typescript-la
 two: number;
 ```
 
-Defined in: [src/generic-types.ts:191](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/generic-types.ts#L191)
+Defined in: [src/generic-types.ts:191](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/generic-types.ts#L191)
 
 ## Functions
 
@@ -46,7 +46,7 @@ Defined in: [src/generic-types.ts:191](https://github.com/mulekick/typescript-la
 function three(s): number;
 ```
 
-Defined in: [src/generic-types.ts:192](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/generic-types.ts#L192)
+Defined in: [src/generic-types.ts:192](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/generic-types.ts#L192)
 
 #### Parameters
 
@@ -66,7 +66,7 @@ Defined in: [src/generic-types.ts:192](https://github.com/mulekick/typescript-la
 function four(s): string;
 ```
 
-Defined in: [src/generic-types.ts:193](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/generic-types.ts#L193)
+Defined in: [src/generic-types.ts:193](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/generic-types.ts#L193)
 
 #### Parameters
 

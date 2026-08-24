@@ -16,7 +16,7 @@ Namespace declaration.
 cee: anotherShape;
 ```
 
-Defined in: [src/declaration.d.ts:32](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/declaration.d.ts#L32)
+Defined in: [src/declaration.d.ts:32](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/declaration.d.ts#L32)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [src/declaration.d.ts:32](https://github.com/mulekick/typescript-lau
 say: returnVoid;
 ```
 
-Defined in: [src/declaration.d.ts:33](https://github.com/mulekick/typescript-launchpad/blob/8eab1aac5398cba6e725dd6ea3ee1a1156fe3794/src/declaration.d.ts#L33)
+Defined in: [src/declaration.d.ts:33](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/declaration.d.ts#L33)
