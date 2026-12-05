@@ -30,8 +30,8 @@ npm run typecheck
 # lint project files
 npm run lint
 
-# run your code using tsx
-npx tsx src/my-awesome-code.ts
+# run your code using node (node >= 24 offers native typescript support)
+node src/my-awesome-code.ts
 
 # build declaration files
 npm run types:build
@@ -72,7 +72,7 @@ This repo ships with code samples that illustrate concepts from the typescript h
 The following `compilerOptions` keys need special attention : 
 - [`"allowImportingTsExtensions": true`](https://www.typescriptlang.org/tsconfig/#allowImportingTsExtensions)
   - Allowed because `noEmit` is true.
-  - `tsx` manages execution while `babel` manages building.
+  - `node` manages execution and debugging while `babel` manages building.
 - [`"noUncheckedSideEffectImports": true`](https://www.typescriptlang.org/tsconfig/#noUncheckedSideEffectImports)
   - Resolves and checks side effects imports explicitly.
   - Non `*.ts` imports may have to be `@ts-ignore`d.
@@ -86,7 +86,7 @@ The following `compilerOptions` keys need special attention :
 - `"maxNodeModuleJsDepth": 0`
   - See above.
 - [`"declarationMap": false`](https://www.typescriptlang.org/tsconfig/#declarationMap)
-  - Opts out of generating [sourcemaps](https://firefox-source-docs.mozilla.org/devtools-user/debugger/how_to/use_a_source_map/index.html) since `tsx` natively supports debugging.
+  - Opts out of generating [sourcemaps](https://firefox-source-docs.mozilla.org/devtools-user/debugger/how_to/use_a_source_map/index.html) since `node` natively supports debugging.
 - `"sourceMap": false`
   - See above.
 - [`"isolatedModules": true`](https://www.typescriptlang.org/tsconfig/#isolatedModules)

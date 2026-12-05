@@ -21,7 +21,7 @@ Sample namespace
 type namespacedType = "namespaced" | "type";
 ```
 
-Defined in: [src/namespaces.ts:16](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/namespaces.ts#L16)
+Defined in: [src/namespaces.ts:16](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/namespaces.ts#L16)
 
 ## Variables
 
@@ -31,4 +31,4 @@ Defined in: [src/namespaces.ts:16](https://github.com/mulekick/typescript-launch
 const namespacedValue: namespacedType;
 ```
 
-Defined in: [src/namespaces.ts:17](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/namespaces.ts#L17)
+Defined in: [src/namespaces.ts:17](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/namespaces.ts#L17)

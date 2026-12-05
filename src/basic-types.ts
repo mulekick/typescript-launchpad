@@ -5,7 +5,11 @@
  * @categoryDescription 1. Object shapes
  * @categoryDescription 2. Object implementations
  * @categoryDescription 3. Literal types
+ * @remarks
+ * - Linting error ignored on purpose, irrelevant here.
  */
+
+/* eslint-disable @typescript-eslint/no-unsafe-class-instance-assignment */
 
 /**
  * Simple interface

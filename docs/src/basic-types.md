@@ -10,22 +10,27 @@ Basic types.
 
 ## Table of contents
 
+* [Remarks](#remarks)
 * [1. Object shapes](#1-object-shapes)
 * [2. Object implementations](#2-object-implementations)
 * [3. Literal types](#3-literal-types)
+
+## Remarks
+
+* Linting error ignored on purpose, irrelevant here.
 
 ## 1. Object shapes
 
 ### objectShape
 
-Defined in: [src/basic-types.ts:18](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L18)
+Defined in: [src/basic-types.ts:22](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L22)
 
 Simple interface
 
 #### Remarks
 
 * Defines object shape: properties names, types, order, [optionality](https://www.typescriptlang.org/docs/handbook/2/objects.html#optional-properties).
-* Interfaces can be [modified after creation](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#interfaces) but this should ***never*** be done.
+* Interfaces can be [modified after creation](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#interfaces) but this should **_never_** be done.
 
 #### Extended by
 
@@ -35,16 +40,16 @@ Simple interface
 
 | Property | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="property-one"></a> `one` | `string` | [src/basic-types.ts:19](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L19) |
-| <a id="property-two"></a> `two?` | `number` | [src/basic-types.ts:20](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L20) |
-| <a id="property-three"></a> `three` | (`s`) => `number` | [src/basic-types.ts:21](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L21) |
-| <a id="property-four"></a> `four` | (`s`) => `string` | [src/basic-types.ts:22](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L22) |
+| <a id="property-one"></a> `one` | `string` | [src/basic-types.ts:23](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L23) |
+| <a id="property-two"></a> `two?` | `number` | [src/basic-types.ts:24](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L24) |
+| <a id="property-three"></a> `three` | (`s`) => `number` | [src/basic-types.ts:25](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L25) |
+| <a id="property-four"></a> `four` | (`s`) => `string` | [src/basic-types.ts:26](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L26) |
 
 ***
 
 ### extendedShape
 
-Defined in: [src/basic-types.ts:34](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L34)
+Defined in: [src/basic-types.ts:38](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L38)
 
 Extended interface
 
@@ -62,11 +67,11 @@ Extended interface
 
 | Property | Modifier | Type | Inherited from | Defined in |
 | ------ | ------ | ------ | ------ | ------ |
-| <a id="property-one-1"></a> `one` | `public` | `string` | [`objectShape`](#objectshape).[`one`](#property-one) | [src/basic-types.ts:19](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L19) |
-| <a id="property-two-1"></a> `two?` | `public` | `number` | [`objectShape`](#objectshape).[`two`](#property-two) | [src/basic-types.ts:20](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L20) |
-| <a id="property-three-1"></a> `three` | `public` | (`s`) => `number` | [`objectShape`](#objectshape).[`three`](#property-three) | [src/basic-types.ts:21](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L21) |
-| <a id="property-four-1"></a> `four` | `public` | (`s`) => `string` | [`objectShape`](#objectshape).[`four`](#property-four) | [src/basic-types.ts:22](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L22) |
-| <a id="property-five"></a> `five` | `readonly` | `symbol` | - | [src/basic-types.ts:35](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L35) |
+| <a id="property-one-1"></a> `one` | `public` | `string` | [`objectShape`](#objectshape).[`one`](#property-one) | [src/basic-types.ts:23](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L23) |
+| <a id="property-two-1"></a> `two?` | `public` | `number` | [`objectShape`](#objectshape).[`two`](#property-two) | [src/basic-types.ts:24](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L24) |
+| <a id="property-three-1"></a> `three` | `public` | (`s`) => `number` | [`objectShape`](#objectshape).[`three`](#property-three) | [src/basic-types.ts:25](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L25) |
+| <a id="property-four-1"></a> `four` | `public` | (`s`) => `string` | [`objectShape`](#objectshape).[`four`](#property-four) | [src/basic-types.ts:26](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L26) |
+| <a id="property-five"></a> `five` | `readonly` | `symbol` | - | [src/basic-types.ts:39](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L39) |
 
 ***
 
@@ -76,20 +81,20 @@ Extended interface
 type extendedType = extendedType;
 ```
 
-Defined in: [src/basic-types.ts:46](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L46)
+Defined in: [src/basic-types.ts:50](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L50)
 
 Extended type
 
 #### Remarks
 
 * Equivalent of extending an interface, actually intersection type of both constituents.
-* Reminder: a ***subtype*** always have more or more specific properties than its ***supertype***.
+* Reminder: a **_subtype_** always have more or more specific properties than its **_supertype_**.
 
 ***
 
 ### derivedShape
 
-Defined in: [src/basic-types.ts:57](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L57)
+Defined in: [src/basic-types.ts:61](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L61)
 
 Create interface from implementation
 
@@ -105,10 +110,10 @@ Create interface from implementation
 
 | Property | Modifier | Type | Inherited from | Defined in |
 | ------ | ------ | ------ | ------ | ------ |
-| <a id="property-five-1"></a> `five` | `readonly` | `symbol` | - | [src/basic-types.ts:58](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L58) |
-| <a id="property-one-2"></a> `one` | `public` | `string` | [`objectClass`](#objectclass).[`one`](#property-one-3) | [src/basic-types.ts:101](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L101) |
-| <a id="property-two-2"></a> `two` | `public` | `number` | [`objectClass`](#objectclass).[`two`](#property-two-3) | [src/basic-types.ts:102](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L102) |
-| <a id="property-three-2"></a> `three` | `public` | (`s`) => `number` | [`objectClass`](#objectclass).[`three`](#property-three-3) | [src/basic-types.ts:103](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L103) |
+| <a id="property-five-1"></a> `five` | `readonly` | `symbol` | - | [src/basic-types.ts:62](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L62) |
+| <a id="property-one-2"></a> `one` | `public` | `string` | [`objectClass`](#objectclass).[`one`](#property-one-3) | [src/basic-types.ts:105](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L105) |
+| <a id="property-two-2"></a> `two` | `public` | `number` | [`objectClass`](#objectclass).[`two`](#property-two-3) | [src/basic-types.ts:106](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L106) |
+| <a id="property-three-2"></a> `three` | `public` | (`s`) => `number` | [`objectClass`](#objectclass).[`three`](#property-three-3) | [src/basic-types.ts:107](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L107) |
 
 #### Methods
 
@@ -118,7 +123,7 @@ Create interface from implementation
 four(s): string;
 ```
 
-Defined in: [src/basic-types.ts:110](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L110)
+Defined in: [src/basic-types.ts:114](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L114)
 
 ###### Parameters
 
@@ -142,7 +147,7 @@ Defined in: [src/basic-types.ts:110](https://github.com/mulekick/typescript-laun
 const objectLiteral: objectShape;
 ```
 
-Defined in: [src/basic-types.ts:67](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L67)
+Defined in: [src/basic-types.ts:71](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L71)
 
 Simple object literal
 
@@ -158,7 +163,7 @@ Simple object literal
 const derivedLiteral: derivedShape;
 ```
 
-Defined in: [src/basic-types.ts:80](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L80)
+Defined in: [src/basic-types.ts:84](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L84)
 
 Derived object literal
 
@@ -170,7 +175,7 @@ Derived object literal
 
 ### objectClass
 
-Defined in: [src/basic-types.ts:100](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L100)
+Defined in: [src/basic-types.ts:104](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L104)
 
 Simple class
 
@@ -200,7 +205,7 @@ Simple class
 new objectClass(): objectClass;
 ```
 
-Defined in: [src/basic-types.ts:104](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L104)
+Defined in: [src/basic-types.ts:108](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L108)
 
 ###### Returns
 
@@ -210,9 +215,9 @@ Defined in: [src/basic-types.ts:104](https://github.com/mulekick/typescript-laun
 
 | Property | Type | Defined in |
 | ------ | ------ | ------ |
-| <a id="property-one-3"></a> `one` | `string` | [src/basic-types.ts:101](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L101) |
-| <a id="property-two-3"></a> `two` | `number` | [src/basic-types.ts:102](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L102) |
-| <a id="property-three-3"></a> `three` | (`s`) => `number` | [src/basic-types.ts:103](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L103) |
+| <a id="property-one-3"></a> `one` | `string` | [src/basic-types.ts:105](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L105) |
+| <a id="property-two-3"></a> `two` | `number` | [src/basic-types.ts:106](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L106) |
+| <a id="property-three-3"></a> `three` | (`s`) => `number` | [src/basic-types.ts:107](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L107) |
 
 #### Methods
 
@@ -222,7 +227,7 @@ Defined in: [src/basic-types.ts:104](https://github.com/mulekick/typescript-laun
 four(s): string;
 ```
 
-Defined in: [src/basic-types.ts:110](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L110)
+Defined in: [src/basic-types.ts:114](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L114)
 
 ###### Parameters
 
@@ -242,7 +247,7 @@ Defined in: [src/basic-types.ts:110](https://github.com/mulekick/typescript-laun
 
 ### derivedClass
 
-Defined in: [src/basic-types.ts:124](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L124)
+Defined in: [src/basic-types.ts:128](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L128)
 
 Derived class
 
@@ -268,7 +273,7 @@ Derived class
 new derivedClass(): derivedClass;
 ```
 
-Defined in: [src/basic-types.ts:126](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L126)
+Defined in: [src/basic-types.ts:130](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L130)
 
 ###### Returns
 
@@ -282,10 +287,10 @@ Defined in: [src/basic-types.ts:126](https://github.com/mulekick/typescript-laun
 
 | Property | Type | Inherited from | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="property-one-4"></a> `one` | `string` | [`extendedShape`](#extendedshape).[`one`](#property-one-1) [`objectClass`](#objectclass).[`one`](#property-one-3) | [src/basic-types.ts:101](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L101) |
-| <a id="property-two-4"></a> `two` | `number` | [`extendedShape`](#extendedshape).[`two`](#property-two-1) [`objectClass`](#objectclass).[`two`](#property-two-3) | [src/basic-types.ts:102](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L102) |
-| <a id="property-three-4"></a> `three` | (`s`) => `number` | [`extendedShape`](#extendedshape).[`three`](#property-three-1) [`objectClass`](#objectclass).[`three`](#property-three-3) | [src/basic-types.ts:103](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L103) |
-| <a id="property-five-2"></a> `five` | `symbol` | - | [src/basic-types.ts:125](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L125) |
+| <a id="property-one-4"></a> `one` | `string` | [`extendedShape`](#extendedshape).[`one`](#property-one-1) [`objectClass`](#objectclass).[`one`](#property-one-3) | [src/basic-types.ts:105](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L105) |
+| <a id="property-two-4"></a> `two` | `number` | [`extendedShape`](#extendedshape).[`two`](#property-two-1) [`objectClass`](#objectclass).[`two`](#property-two-3) | [src/basic-types.ts:106](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L106) |
+| <a id="property-three-4"></a> `three` | (`s`) => `number` | [`extendedShape`](#extendedshape).[`three`](#property-three-1) [`objectClass`](#objectclass).[`three`](#property-three-3) | [src/basic-types.ts:107](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L107) |
+| <a id="property-five-2"></a> `five` | `symbol` | - | [src/basic-types.ts:129](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L129) |
 
 #### Methods
 
@@ -295,7 +300,7 @@ Defined in: [src/basic-types.ts:126](https://github.com/mulekick/typescript-laun
 four(s): string;
 ```
 
-Defined in: [src/basic-types.ts:131](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L131)
+Defined in: [src/basic-types.ts:135](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L135)
 
 ###### Parameters
 
@@ -326,7 +331,7 @@ const literal: {
 };
 ```
 
-Defined in: [src/basic-types.ts:148](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L148)
+Defined in: [src/basic-types.ts:152](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L152)
 
 Create literal type from implementation
 
@@ -334,8 +339,8 @@ Create literal type from implementation
 
 | Name | Type | Default value | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="property-a"></a> `a` | `0` | `0` | [src/basic-types.ts:148](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L148) |
-| <a id="property-b"></a> `b` | `"union"` | - | [src/basic-types.ts:148](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/basic-types.ts#L148) |
+| <a id="property-a"></a> `a` | `0` | `0` | [src/basic-types.ts:152](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L152) |
+| <a id="property-b"></a> `b` | `"union"` | - | [src/basic-types.ts:152](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/basic-types.ts#L152) |
 
 #### Remarks
 

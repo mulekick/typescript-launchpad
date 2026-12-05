@@ -14,4 +14,4 @@
 const ambient: ambientShape;
 ```
 
-Defined in: [src/ambient.d.ts:26](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/ambient.d.ts#L26)
+Defined in: [src/ambient.d.ts:26](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/ambient.d.ts#L26)

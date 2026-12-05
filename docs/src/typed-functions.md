@@ -25,13 +25,13 @@ Typed functions.
 type basicFn = basicFn;
 ```
 
-Defined in: [src/typed-functions.ts:32](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/typed-functions.ts#L32)
+Defined in: [src/typed-functions.ts:32](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/typed-functions.ts#L32)
 
 Typed function declaration
 
 #### Remarks
 
-* Function signatures are declared using ***function type expressions***.
+* Function signatures are declared using **_function type expressions_**.
 * Static typing consistency will be checked for implementations at the codebase level.
 
 ***
@@ -42,7 +42,7 @@ Typed function declaration
 const basic: basicFn;
 ```
 
-Defined in: [src/typed-functions.ts:40](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/typed-functions.ts#L40)
+Defined in: [src/typed-functions.ts:40](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/typed-functions.ts#L40)
 
 Typed function implementation
 
@@ -58,7 +58,7 @@ Typed function implementation
 type restrictedFn = (v) => string;
 ```
 
-Defined in: [src/typed-functions.ts:48](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/typed-functions.ts#L48)
+Defined in: [src/typed-functions.ts:48](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/typed-functions.ts#L48)
 
 Function accepting an union type
 
@@ -80,7 +80,7 @@ Function accepting an union type
 const restricted: restrictedFn;
 ```
 
-Defined in: [src/typed-functions.ts:54](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/typed-functions.ts#L54)
+Defined in: [src/typed-functions.ts:54](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/typed-functions.ts#L54)
 
 Pass a literal type as an argument
 
@@ -89,12 +89,12 @@ Pass a literal type as an argument
 ### shapeConstructor
 
 ```ts
-type shapeConstructor = () => 
+type shapeConstructor = new () => 
   | objectShape
   | extendedShape;
 ```
 
-Defined in: [src/typed-functions.ts:74](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/typed-functions.ts#L74)
+Defined in: [src/typed-functions.ts:74](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/typed-functions.ts#L74)
 
 Construct signature
 
@@ -117,7 +117,7 @@ function createObject(C):
   | extendedShape;
 ```
 
-Defined in: [src/typed-functions.ts:82](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/typed-functions.ts#L82)
+Defined in: [src/typed-functions.ts:82](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/typed-functions.ts#L82)
 
 Construct signature usage
 
@@ -142,7 +142,7 @@ Construct signature usage
 function processEventWithDate(one, two?): string;
 ```
 
-Defined in: [src/typed-functions.ts:105](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/typed-functions.ts#L105)
+Defined in: [src/typed-functions.ts:105](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/typed-functions.ts#L105)
 
 Function overloads implementation
 
@@ -160,8 +160,8 @@ Function overloads implementation
 ##### Remarks
 
 * Reminder : ECMA [does not natively support overloads](https://developer.mozilla.org/en-US/search?q=overloads).
-* However, typescript allows overloading functions with [***compatible overload signatures***](https://www.typescriptlang.org/docs/handbook/2/functions.html#function-overloads).
-* Typescript only recognizes overload signatures (the ***implementation signature*** is ***hidden*** from the rest of the code).
+* However, typescript allows overloading functions with [**_compatible overload signatures_**](https://www.typescriptlang.org/docs/handbook/2/functions.html#function-overloads).
+* Typescript only recognizes overload signatures (the **_implementation signature_** is **_hidden_** from the rest of the code).
 * The following example defines 2 overload signatures for a specific implementation (the use of function declaration is required).
 * Typescript makes the date argument mandatory for the second overload even though it is not in the implementation.
 * Best practices :
@@ -174,7 +174,7 @@ Function overloads implementation
 function processEventWithDate(one, two): string;
 ```
 
-Defined in: [src/typed-functions.ts:106](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/typed-functions.ts#L106)
+Defined in: [src/typed-functions.ts:106](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/typed-functions.ts#L106)
 
 Function overloads implementation
 
@@ -192,8 +192,8 @@ Function overloads implementation
 ##### Remarks
 
 * Reminder : ECMA [does not natively support overloads](https://developer.mozilla.org/en-US/search?q=overloads).
-* However, typescript allows overloading functions with [***compatible overload signatures***](https://www.typescriptlang.org/docs/handbook/2/functions.html#function-overloads).
-* Typescript only recognizes overload signatures (the ***implementation signature*** is ***hidden*** from the rest of the code).
+* However, typescript allows overloading functions with [**_compatible overload signatures_**](https://www.typescriptlang.org/docs/handbook/2/functions.html#function-overloads).
+* Typescript only recognizes overload signatures (the **_implementation signature_** is **_hidden_** from the rest of the code).
 * The following example defines 2 overload signatures for a specific implementation (the use of function declaration is required).
 * Typescript makes the date argument mandatory for the second overload even though it is not in the implementation.
 * Best practices :
@@ -208,7 +208,7 @@ Function overloads implementation
 type doItUsingThis = (this, value) => number;
 ```
 
-Defined in: [src/typed-functions.ts:144](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/typed-functions.ts#L144)
+Defined in: [src/typed-functions.ts:144](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/typed-functions.ts#L144)
 
 Annotate `this` in a function type expression
 
@@ -236,7 +236,7 @@ Annotate `this` in a function type expression
 const returnLength: doItUsingThis;
 ```
 
-Defined in: [src/typed-functions.ts:154](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/typed-functions.ts#L154)
+Defined in: [src/typed-functions.ts:154](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/typed-functions.ts#L154)
 
 Type annotations for `this`.
 
@@ -253,7 +253,7 @@ Type annotations for `this`.
 type restParamsFn<T> = (one, two, ...three) => string;
 ```
 
-Defined in: [src/typed-functions.ts:168](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/typed-functions.ts#L168)
+Defined in: [src/typed-functions.ts:168](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/typed-functions.ts#L168)
 
 Generic function type expression with rest parameters.
 
@@ -261,7 +261,7 @@ Generic function type expression with rest parameters.
 
 | Type Parameter |
 | ------ |
-| `T` |
+| <a id="type-parameter-t"></a> `T` |
 
 #### Parameters
 
@@ -287,7 +287,7 @@ const fnAcceptRestParams: restParamsFn<
 }>;
 ```
 
-Defined in: [src/typed-functions.ts:174](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/typed-functions.ts#L174)
+Defined in: [src/typed-functions.ts:174](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/typed-functions.ts#L174)
 
 Implementation using typed rest parameters.
 
@@ -299,7 +299,7 @@ Implementation using typed rest parameters.
 type voidFn = () => void;
 ```
 
-Defined in: [src/typed-functions.ts:219](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/typed-functions.ts#L219)
+Defined in: [src/typed-functions.ts:219](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/typed-functions.ts#L219)
 
 `void` in function type expressions
 
@@ -319,7 +319,7 @@ Defined in: [src/typed-functions.ts:219](https://github.com/mulekick/typescript-
 const valid: voidFn;
 ```
 
-Defined in: [src/typed-functions.ts:228](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/typed-functions.ts#L228)
+Defined in: [src/typed-functions.ts:228](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/typed-functions.ts#L228)
 
 `void` as a return type annotation
 

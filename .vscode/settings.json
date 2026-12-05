@@ -1,0 +1,6 @@
+{
+    // use Go implementation
+    "js/ts.experimental.useTsgo": true,
+    // point to local typescript package
+    "js/ts.tsdk.path": "./node_modules/@typescript/native"
+}

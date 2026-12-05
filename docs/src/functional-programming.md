@@ -22,7 +22,7 @@ Functional programming.
 type TypedFunction<R, T> = (...args) => T;
 ```
 
-Defined in: [src/functional-programming.ts:20](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/functional-programming.ts#L20)
+Defined in: [src/functional-programming.ts:20](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/functional-programming.ts#L20)
 
 Generic function type
 
@@ -30,8 +30,8 @@ Generic function type
 
 | Type Parameter |
 | ------ |
-| `R` *extends* `unknown`\[] |
-| `T` |
+| <a id="type-parameter-r"></a> `R` *extends* `unknown`\[] |
+| <a id="type-parameter-t"></a> `T` |
 
 #### Parameters
 
@@ -51,7 +51,7 @@ Generic function type
 type PromisifyFunction<T> = T extends TypedFunction<infer Z, infer X> ? (fn) => (...args) => Promise<Awaited<X>> : never;
 ```
 
-Defined in: [src/functional-programming.ts:26](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/functional-programming.ts#L26)
+Defined in: [src/functional-programming.ts:26](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/functional-programming.ts#L26)
 
 Generic higher-order function type
 
@@ -59,7 +59,7 @@ Generic higher-order function type
 
 | Type Parameter |
 | ------ |
-| `T` |
+| <a id="type-parameter-t-1"></a> `T` |
 
 ***
 
@@ -72,7 +72,7 @@ type TimeExecution<T> = T extends TypedFunction<infer Z, infer X> ? (fn) => (...
 } : never;
 ```
 
-Defined in: [src/functional-programming.ts:32](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/functional-programming.ts#L32)
+Defined in: [src/functional-programming.ts:32](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/functional-programming.ts#L32)
 
 Another example
 
@@ -80,7 +80,7 @@ Another example
 
 | Type Parameter |
 | ------ |
-| `T` |
+| <a id="type-parameter-t-2"></a> `T` |
 
 ## 2. Typed higher order functions implementations
 
@@ -90,7 +90,7 @@ Another example
 const promisifySyncFn: PromisifyFunction<(...args) => string>;
 ```
 
-Defined in: [src/functional-programming.ts:41](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/functional-programming.ts#L41)
+Defined in: [src/functional-programming.ts:41](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/functional-programming.ts#L41)
 
 Promisify sync function
 
@@ -107,7 +107,7 @@ Promisify sync function
 const promisifyAsyncFn: PromisifyFunction<(...args) => Promise<number>>;
 ```
 
-Defined in: [src/functional-programming.ts:56](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/functional-programming.ts#L56)
+Defined in: [src/functional-programming.ts:56](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/functional-programming.ts#L56)
 
 Promisify async function
 
@@ -123,7 +123,7 @@ Promisify async function
 const timeExecutionHook: TimeExecution<(...args) => number>;
 ```
 
-Defined in: [src/functional-programming.ts:73](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/functional-programming.ts#L73)
+Defined in: [src/functional-programming.ts:73](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/functional-programming.ts#L73)
 
 Time function execution
 
@@ -140,7 +140,7 @@ Time function execution
 const promisedString: ReturnType<typeof promisifySyncFn>;
 ```
 
-Defined in: [src/functional-programming.ts:86](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/functional-programming.ts#L86)
+Defined in: [src/functional-programming.ts:86](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/functional-programming.ts#L86)
 
 Usage: pass a sync function to a hook
 
@@ -156,7 +156,7 @@ Usage: pass a sync function to a hook
 const promisedPromise: ReturnType<typeof promisifyAsyncFn>;
 ```
 
-Defined in: [src/functional-programming.ts:98](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/functional-programming.ts#L98)
+Defined in: [src/functional-programming.ts:98](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/functional-programming.ts#L98)
 
 Usage: pass an async function to a hook
 
@@ -172,7 +172,7 @@ Usage: pass an async function to a hook
 const timedCountAllChars: ReturnType<typeof timeExecutionHook>;
 ```
 
-Defined in: [src/functional-programming.ts:112](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/functional-programming.ts#L112)
+Defined in: [src/functional-programming.ts:112](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/functional-programming.ts#L112)
 
 Usage: pass an async function to a hook
 

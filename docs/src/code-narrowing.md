@@ -22,7 +22,7 @@ Code narrowing.
 function whichPrimitiveType(v): string;
 ```
 
-Defined in: [src/code-narrowing.ts:26](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/code-narrowing.ts#L26)
+Defined in: [src/code-narrowing.ts:26](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/code-narrowing.ts#L26)
 
 `typeof` and `instanceof` based narrowing
 
@@ -49,7 +49,7 @@ Defined in: [src/code-narrowing.ts:26](https://github.com/mulekick/typescript-la
 function isExtended(o): o is extendedShape;
 ```
 
-Defined in: [src/code-narrowing.ts:59](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/code-narrowing.ts#L59)
+Defined in: [src/code-narrowing.ts:59](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/code-narrowing.ts#L59)
 
 Type predicate
 
@@ -76,7 +76,7 @@ Type predicate
 function runPredicate(o): symbol;
 ```
 
-Defined in: [src/code-narrowing.ts:73](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/code-narrowing.ts#L73)
+Defined in: [src/code-narrowing.ts:73](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/code-narrowing.ts#L73)
 
 Narrowing with predicate
 
@@ -94,7 +94,7 @@ Narrowing with predicate
 
 * Using predicates is part of building an efficient type system.
 * The commented pattern is an equivalent implementation but considered unsafe by the compiler.
-* As a result, ***type assertions should be paired with predicates as often as possible***.
+* As a result, **_type assertions should be paired with predicates as often as possible_**.
 * See also [assertion based narrowing](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-7.html#assertion-functions) for node typescript.
 * See also this [example](https://www.typescriptlang.org/docs/handbook/2/classes.html#this-types) that combines `this` with type predicates for narrowing.
 
@@ -106,7 +106,7 @@ Narrowing with predicate
 function processEvent(o): string;
 ```
 
-Defined in: [src/code-narrowing.ts:88](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/code-narrowing.ts#L88)
+Defined in: [src/code-narrowing.ts:88](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/code-narrowing.ts#L88)
 
 Narrowing with discriminated unions
 

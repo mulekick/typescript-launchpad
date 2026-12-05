@@ -22,7 +22,7 @@ Composed types.
 type ecmaPrimitives = ecmaPrimitives;
 ```
 
-Defined in: [src/composed-types.ts:23](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/composed-types.ts#L23)
+Defined in: [src/composed-types.ts:23](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/composed-types.ts#L23)
 
 Union of primitive types
 
@@ -44,7 +44,7 @@ Union of primitive types
 type ecmaSpecialCases = ecmaSpecialCases;
 ```
 
-Defined in: [src/composed-types.ts:34](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/composed-types.ts#L34)
+Defined in: [src/composed-types.ts:34](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/composed-types.ts#L34)
 
 Union of special types
 
@@ -62,7 +62,7 @@ Union of special types
 type impossible = never;
 ```
 
-Defined in: [src/composed-types.ts:43](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/composed-types.ts#L43)
+Defined in: [src/composed-types.ts:43](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/composed-types.ts#L43)
 
 Empty intersection type
 
@@ -78,7 +78,7 @@ Empty intersection type
 type unit = "unit";
 ```
 
-Defined in: [src/composed-types.ts:54](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/composed-types.ts#L54)
+Defined in: [src/composed-types.ts:54](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/composed-types.ts#L54)
 
 Subtype from a union type
 
@@ -96,7 +96,7 @@ Subtype from a union type
 type event = serverEvent | userEvent;
 ```
 
-Defined in: [src/composed-types.ts:68](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/composed-types.ts#L68)
+Defined in: [src/composed-types.ts:68](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/composed-types.ts#L68)
 
 Discriminated union types
 

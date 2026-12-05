@@ -22,7 +22,7 @@ Conditional types.
 type conditional<T> = conditional<T>;
 ```
 
-Defined in: [src/conditional-types.ts:41](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/conditional-types.ts#L41)
+Defined in: [src/conditional-types.ts:41](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/conditional-types.ts#L41)
 
 Create a conditional generic type with the `extends` keyword
 
@@ -30,7 +30,7 @@ Create a conditional generic type with the `extends` keyword
 
 | Type Parameter |
 | ------ |
-| `T` |
+| <a id="type-parameter-t"></a> `T` |
 
 #### Remarks
 
@@ -44,7 +44,7 @@ Create a conditional generic type with the `extends` keyword
 type constrained<T> = constrained<T>;
 ```
 
-Defined in: [src/conditional-types.ts:48](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/conditional-types.ts#L48)
+Defined in: [src/conditional-types.ts:48](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/conditional-types.ts#L48)
 
 Constrain a generic type using a condition
 
@@ -52,7 +52,7 @@ Constrain a generic type using a condition
 
 | Type Parameter |
 | ------ |
-| `T` |
+| <a id="type-parameter-t-1"></a> `T` |
 
 ***
 
@@ -62,7 +62,7 @@ Constrain a generic type using a condition
 type typeNarrowing<T> = typeNarrowing<T>;
 ```
 
-Defined in: [src/conditional-types.ts:57](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/conditional-types.ts#L57)
+Defined in: [src/conditional-types.ts:57](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/conditional-types.ts#L57)
 
 Type narrowing (type equivalent of code narrowing)
 
@@ -70,7 +70,7 @@ Type narrowing (type equivalent of code narrowing)
 
 | Type Parameter |
 | ------ |
-| `T` *extends* [`objectShape`](basic-types.md#objectshape) | `string` |
+| <a id="type-parameter-t-2"></a> `T` *extends* [`objectShape`](basic-types.md#objectshape) | `string` |
 
 #### Remarks
 
@@ -84,7 +84,7 @@ Type narrowing (type equivalent of code narrowing)
 const possible: typeNarrowing<string>;
 ```
 
-Defined in: [src/conditional-types.ts:77](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/conditional-types.ts#L77)
+Defined in: [src/conditional-types.ts:77](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/conditional-types.ts#L77)
 
 Type narrowing example 1
 
@@ -96,7 +96,7 @@ Type narrowing example 1
 const alsoPossible: typeNarrowing<objectShape>;
 ```
 
-Defined in: [src/conditional-types.ts:83](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/conditional-types.ts#L83)
+Defined in: [src/conditional-types.ts:83](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/conditional-types.ts#L83)
 
 Type narrowing example 2
 
@@ -108,7 +108,7 @@ Type narrowing example 2
 type echoingType<T> = echoingType<T>;
 ```
 
-Defined in: [src/conditional-types.ts:93](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/conditional-types.ts#L93)
+Defined in: [src/conditional-types.ts:93](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/conditional-types.ts#L93)
 
 `infer` keyword.
 
@@ -116,7 +116,7 @@ Defined in: [src/conditional-types.ts:93](https://github.com/mulekick/typescript
 
 | Type Parameter |
 | ------ |
-| `T` |
+| <a id="type-parameter-t-3"></a> `T` |
 
 #### Remarks
 
@@ -131,7 +131,7 @@ Defined in: [src/conditional-types.ts:93](https://github.com/mulekick/typescript
 type echoedType = number;
 ```
 
-Defined in: [src/conditional-types.ts:102](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/conditional-types.ts#L102)
+Defined in: [src/conditional-types.ts:102](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/conditional-types.ts#L102)
 
 Simplest possible use of `infer`
 
@@ -147,7 +147,7 @@ Simplest possible use of `infer`
 type layerOne<T> = layerOne<T>;
 ```
 
-Defined in: [src/conditional-types.ts:109](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/conditional-types.ts#L109)
+Defined in: [src/conditional-types.ts:109](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/conditional-types.ts#L109)
 
 "Inner" type wrapper
 
@@ -155,7 +155,7 @@ Defined in: [src/conditional-types.ts:109](https://github.com/mulekick/typescrip
 
 | Type Parameter |
 | ------ |
-| `T` |
+| <a id="type-parameter-t-4"></a> `T` |
 
 ***
 
@@ -165,7 +165,7 @@ Defined in: [src/conditional-types.ts:109](https://github.com/mulekick/typescrip
 type layerTwo<T> = layerTwo<T>;
 ```
 
-Defined in: [src/conditional-types.ts:116](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/conditional-types.ts#L116)
+Defined in: [src/conditional-types.ts:116](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/conditional-types.ts#L116)
 
 "Outer" type wrapper
 
@@ -173,7 +173,7 @@ Defined in: [src/conditional-types.ts:116](https://github.com/mulekick/typescrip
 
 | Type Parameter |
 | ------ |
-| `T` |
+| <a id="type-parameter-t-5"></a> `T` |
 
 ***
 
@@ -183,7 +183,7 @@ Defined in: [src/conditional-types.ts:116](https://github.com/mulekick/typescrip
 type unwrap<T> = unwrap<T>;
 ```
 
-Defined in: [src/conditional-types.ts:131](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/conditional-types.ts#L131)
+Defined in: [src/conditional-types.ts:131](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/conditional-types.ts#L131)
 
 Unwrapping of nested types.
 
@@ -191,7 +191,7 @@ Unwrapping of nested types.
 
 | Type Parameter |
 | ------ |
-| `T` |
+| <a id="type-parameter-t-6"></a> `T` |
 
 #### Remarks
 
@@ -205,7 +205,7 @@ Unwrapping of nested types.
 type impossibleType<T> = impossibleType<T>;
 ```
 
-Defined in: [src/conditional-types.ts:147](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/conditional-types.ts#L147)
+Defined in: [src/conditional-types.ts:147](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/conditional-types.ts#L147)
 
 Using generic type with inferred type.
 
@@ -213,7 +213,7 @@ Using generic type with inferred type.
 
 | Type Parameter |
 | ------ |
-| `T` |
+| <a id="type-parameter-t-7"></a> `T` |
 
 #### Remarks
 
@@ -228,7 +228,7 @@ Using generic type with inferred type.
 type NonDistributive<T> = NonDistributive<T>;
 ```
 
-Defined in: [src/conditional-types.ts:170](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/conditional-types.ts#L170)
+Defined in: [src/conditional-types.ts:170](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/conditional-types.ts#L170)
 
 Use an union type with a generic type
 
@@ -236,7 +236,7 @@ Use an union type with a generic type
 
 | Type Parameter |
 | ------ |
-| `T` |
+| <a id="type-parameter-t-8"></a> `T` |
 
 ***
 
@@ -246,7 +246,7 @@ Use an union type with a generic type
 type Distributive<T> = Distributive<T>;
 ```
 
-Defined in: [src/conditional-types.ts:177](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/conditional-types.ts#L177)
+Defined in: [src/conditional-types.ts:177](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/conditional-types.ts#L177)
 
 Distribute a generic type over a union of types
 
@@ -254,7 +254,7 @@ Distribute a generic type over a union of types
 
 | Type Parameter |
 | ------ |
-| `T` |
+| <a id="type-parameter-t-9"></a> `T` |
 
 ***
 
@@ -264,6 +264,6 @@ Distribute a generic type over a union of types
 const one: NonDistributive<string | symbol>;
 ```
 
-Defined in: [src/conditional-types.ts:183](https://github.com/mulekick/typescript-launchpad/blob/71bb8a92ca85d6f4bafc76ec5d5d76ce0898e044/src/conditional-types.ts#L183)
+Defined in: [src/conditional-types.ts:183](https://github.com/mulekick/typescript-launchpad/blob/9e3480c8f27296f2494c2d1164f346acfa40ae15/src/conditional-types.ts#L183)
 
 Non- distributive : each array element is a union of types

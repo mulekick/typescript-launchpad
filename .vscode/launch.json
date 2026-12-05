@@ -7,15 +7,13 @@
         {
             "type": "node",
             "request": "launch",
-            "name": "debug main script",
+            "name": "debug sample script",
             "skipFiles": [ "<node_internals>/**" ],
             // log output in current terminal instead of debug console
             "console": "integratedTerminal",
             "internalConsoleOptions": "neverOpen",
-            // run using tsx
-            "runtimeExecutable": "${workspaceFolder}/node_modules/.bin/tsx",
             // debug main file
-            "program": "${workspaceFolder}/src/main.ts"
+            "program": "${workspaceFolder}/src/functional-programming.ts"
         }
     ]
 }
